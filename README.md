@@ -130,7 +130,7 @@ sudo ./modules/mas_manage.sh
 Если вам нравится этот проект и вы хотите поддержать его развитие, вы можете сделать пожертвование
 
 ### 💎 Криптовалюта | Cryptocurrency
-**TON Space**: `UQBh0Cgy5um8oChpXBl8O0NbTwyj1tVXH6RO07c9b3rCD4kf`
+**BNB Smart Chain (BSC)** — `0x135686e9e91f3700afc1581852fF09090a7b34B9`
 
 ### 💳 Фиатные платежи | Fiat Payments
 **CloudTips**: [https://pay.cloudtips.ru/p/244b03de](https://pay.cloudtips.ru/p/244b03de)
